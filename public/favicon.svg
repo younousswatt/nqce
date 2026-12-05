@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Nous qui cherchons encore">
+  <rect width="64" height="64" fill="#F3EFE7"/>
+  <path d="M14 46 V18 H20 L32 36 L44 18 H50 V46 H44 V28 L34 42 H30 L20 28 V46 Z" fill="#252522"/>
+  <rect x="14" y="50" width="36" height="2" fill="#A46E5B"/>
+</svg>
