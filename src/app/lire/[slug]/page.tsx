@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight } from "lucide-react";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { FadeIn } from "@/components/ui/FadeIn";
 import {
@@ -98,34 +97,24 @@ export default async function ReadingPage({ params }: Props) {
             className="mx-auto mt-14 grid max-w-3xl gap-4 border-y border-[color:var(--line)] py-8 sm:grid-cols-2"
           >
             {prev ? (
-              <Link
+              <ButtonLink
                 href={`/lire/${prev.slug}`}
-                className="group flex items-start gap-3 no-underline"
+                variant="ghost"
+                className="w-full justify-start whitespace-normal text-left"
               >
-                <ArrowLeft className="mt-1 shrink-0 text-stone transition group-hover:text-terracotta" size={18} aria-hidden />
-                <span>
-                  <span className="block text-sm text-stone">Texte précédent</span>
-                  <span className="font-serif text-xl group-hover:text-terracotta">
-                    {prev.title}
-                  </span>
-                </span>
-              </Link>
+                Texte précédent : {prev.title}
+              </ButtonLink>
             ) : (
               <div />
             )}
             {next ? (
-              <Link
+              <ButtonLink
                 href={`/lire/${next.slug}`}
-                className="group flex items-start justify-end gap-3 text-right no-underline"
+                variant="ghost"
+                className="w-full justify-end whitespace-normal text-right"
               >
-                <span>
-                  <span className="block text-sm text-stone">Texte suivant</span>
-                  <span className="font-serif text-xl group-hover:text-terracotta">
-                    {next.title}
-                  </span>
-                </span>
-                <ArrowRight className="mt-1 shrink-0 text-stone transition group-hover:text-terracotta" size={18} aria-hidden />
-              </Link>
+                Texte suivant : {next.title}
+              </ButtonLink>
             ) : null}
           </nav>
         </FadeIn>

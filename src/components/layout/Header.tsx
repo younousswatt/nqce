@@ -10,6 +10,7 @@ const links = [
   { href: "/lire", label: "Lire" },
   { href: "/participer", label: "Participer" },
   { href: "/a-propos", label: "À propos" },
+  { href: "/confidentialite", label: "Confidentialité" },
 ];
 
 export function Header() {

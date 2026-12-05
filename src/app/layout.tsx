@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Cormorant_Garamond, DM_Sans } from "next/font/google";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
+import { PageScrollReset } from "@/components/layout/PageScrollReset";
 import { SITE } from "@/lib/site";
 import "./globals.css";
 
@@ -73,12 +74,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fr">
+    <html lang="fr" data-scroll-behavior="smooth">
       <body className={`${cormorant.variable} ${dmSans.variable} antialiased`}>
         <a href="#contenu" className="skip-link">
           Aller au contenu
         </a>
         <div className="flex min-h-screen flex-col">
+          <PageScrollReset />
           <Header />
           <main id="contenu" className="flex-1">
             {children}
